@@ -1,1 +1,1 @@
-Welcome to the fortressofpain wiki!
+Welcome to the Fortress of Pain wiki!
