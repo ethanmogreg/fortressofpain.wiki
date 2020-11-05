@@ -1,3 +1,3 @@
 The theme of my map is a medieval fortress, but of course full of deadly enemies. The textures that helped me decide on me theme were these: 
 
-![Textures](https://github.com/ethanmogreg/quakemap/blob/main/Map/texmex.png)
+![Textures](https://github.com/ethanmogreg/quakemap/blob/main/map/texmex.png)
