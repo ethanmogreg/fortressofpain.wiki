@@ -8,7 +8,7 @@
 
 5. Fortress Hallways - One path takes you down a dead end the player won't yet be able to access without a key. The other path takes the player to the sixth area. Both paths have Knights and Death Knights, so two main combat encounters but one of them is optional until later. 
 
-6. Fortress Sewer - The zombie is introduced here in these zombie infested waters. The sewer has two different directions the player can take. One of them is optional and the player is rewarded with armor, the other will lead the player into finding a key, and entering a teleporter that takes them back to the Fortress Lobby. Both the key and armor are guarded by Scrag's however, which are introduced for the first time here. 
+6. Fortress Sewer - Zombies appear in these zombie infested waters. The sewer has two different directions the player can take. One of them is optional and the player is rewarded with armor, the other will lead the player into finding a key, and entering a teleporter that takes them back to the Fortress Lobby. Both the key and armor are guarded by Scrag's however, which are introduced for the first time here. 
 
 7. Fortress Top - The very top floor of the fortress, which can be accessed with a key. Once they reach the Fortress Top the area back will close off. The top floor is generally used to scout for intruders. A Shambler will be found here that acts as a boss fight.
 
