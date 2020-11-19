@@ -1,1 +1,1 @@
-![Magma Escape](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/Magma%20Escape.png)
+![Magma Escape](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/Magma%20Escape.jpg)
