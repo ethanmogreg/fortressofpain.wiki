@@ -1,3 +1,5 @@
+## Magma Escape (Area 2) Topdown Map ##
+
 ![Magma Escape](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/Magma%20Escape.jpg)
 
 1. The player enters from the spawn area and is greeted with Zombies right off the bat. Around the corner is a melee enemy, the Knight. Luckily the player can retreat into their spawn area to deal with these enemies before continuing to progress.
