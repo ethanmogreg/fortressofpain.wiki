@@ -2,6 +2,9 @@
 
 ![Magma Escape](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/Magma%20Escape.jpg)
 
+
+### Walkthrough ###
+
 1. The player enters from the spawn area and is greeted with Zombies right off the bat. Around the corner is a melee enemy, the Knight. Luckily the player can retreat into their spawn area to deal with these enemies before continuing to progress.
 
 2. The player makes it to a lava section. They cannot walk further without dying and must jump on the platforms to proceed.
