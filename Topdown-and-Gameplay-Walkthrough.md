@@ -21,6 +21,9 @@
 
 ![Bridge of Pain](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/pain%20bridge.jpg)
 
+
+### Walkthrough ###
+
 1. The player enters the bridge from magma escape. The bridge connects to the fortress. There are Ogre's on top of pillars shooting at the player as soon as they enter onto the bridge, as well as Death Knights on the bridge itself. It would be wise for the player to back into area 2 so that they aren't overwhelmed by enemies, or they could jump into the water to escape, although it is infested with swarmers (Rotfish). 
 
 2. If the player continues on the bridge, there are more Ogre's on pillars as well as Scrag's flying above the water they need to watch out for. 
