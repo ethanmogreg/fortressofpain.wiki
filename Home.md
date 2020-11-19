@@ -8,3 +8,5 @@ Welcome to the Fortress of Pain wiki!
 [Enemies](https://github.com/ethanmogreg/fortressofpain/wiki/Enemies)
 
 [Theme](https://github.com/ethanmogreg/fortressofpain/wiki/Theme)
+
+[Topdown and Gameplay Walkthrough](https://github.com/ethanmogreg/fortressofpain/wiki/Topdown-and-Gameplay-Walkthrough)
