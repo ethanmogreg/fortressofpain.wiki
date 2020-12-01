@@ -56,6 +56,8 @@ A big room is 1296 units long if you count any area as a room. If you could only
 
 Video on the metrics:
 
-[![Image of Video][https://github.com/ethanmogreg/fortressofpain/blob/main/Map/metrics.png "Video on Metrics"]][1]
+[![Image of Video][1]][2]
 
-[1]:https://www.youtube.com/watch?v=IcNKkwLhN4o&feature=youtu.be
+[1]:https://github.com/ethanmogreg/fortressofpain/blob/main/Map/metrics.png
+
+[2]:https://www.youtube.com/watch?v=IcNKkwLhN4o&feature=youtu.be
