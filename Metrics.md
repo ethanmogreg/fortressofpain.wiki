@@ -16,7 +16,7 @@ The same as the standard path, 192 units wide.
 
 **What is the height and width of standard cover?**
 
-The standard cover is 96 units wide.
+The standard cover is 96 units wide and 256 units tall.
 
 **How tall is a standard jump up?**
 
