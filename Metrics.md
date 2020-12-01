@@ -26,10 +26,30 @@ The standard jump is 32 units high.
 
 The standard jump forward is 128 units.
 
-How far is a difficult jump forward (used sparingly or never)
-How tall is your stair step height?
-What is the max angle of a ramp you want to use?
-How tall are ceilings in a basic hallway / room?
-How tall are ceilings in a confined hallway / small room?
-How long is a short hallway / small room?
-How long is a long hallway / big room?
+**How far is a difficult jump forward (used sparingly or never)**
+
+A difficult jump forward is 240 units.
+
+**How tall is your stair step height?**
+
+A stair step is 16 units tall.
+
+**What is the max angle of a ramp you want to use?**
+
+The max angle for any sort of ramp I want to use is 45 degrees.
+
+**How tall are ceilings in a basic hallway / room?**
+
+256 units high for a room. 160 units for a basic hallway.
+
+**How tall are ceilings in a confined hallway / small room?**
+
+128 units for a confined hallway. 176 units tall for a small room.
+
+**How long is a short hallway / small room?**
+
+A short hallway is 592 units long. A small room is 448 units long.
+
+**How long is a long hallway / big room?**
+
+A big room is 800 units long. A long hallway is 3168 units long.
