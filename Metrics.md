@@ -53,3 +53,9 @@ A short hallway is 592 units long. A small room is 448 units long.
 **How long is a long hallway / big room?**
 
 A big room is 1296 units long if you count any area as a room. If you could only rooms inside the fortress, then it is 752 units long. A long hallway is 3168 units long.
+
+Video on the metrics:
+
+[![Image of Video][1]
+
+[1]:https://github.com/ethanmogreg/fortressofpain/blob/main/Map/metrics.png
