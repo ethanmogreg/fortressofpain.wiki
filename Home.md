@@ -3,6 +3,8 @@ Welcome to the Fortress of Pain wiki!
 ## Pages:
 [Areas](https://github.com/ethanmogreg/fortressofpain/wiki/Areas)
 
+[Metrics](https://github.com/ethanmogreg/fortressofpain/wiki/Metrics)
+
 [Bubble Diagram](https://github.com/ethanmogreg/fortressofpain/wiki/Bubble-Diagram)
 
 [Enemies](https://github.com/ethanmogreg/fortressofpain/wiki/Enemies)
