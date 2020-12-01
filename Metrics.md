@@ -40,11 +40,11 @@ The max angle for any sort of ramp I want to use is 45 degrees.
 
 **How tall are ceilings in a basic hallway / room?**
 
-256 units high for a room. 160 units for a basic hallway.
+256 units high for a room. 224 units for a basic hallway.
 
 **How tall are ceilings in a confined hallway / small room?**
 
-128 units for a confined hallway. 176 units tall for a small room.
+160 units for a confined hallway. 176 units tall for a small room.
 
 **How long is a short hallway / small room?**
 
