@@ -25,4 +25,10 @@ Initially all the ogres immediately fell off these pillars. To fix this I just a
 
 The final issue I don't have an image for is enemies being triggered when I didn't want them to. Enemies would already be waiting for the player directly behind a door when they shouldn't be. To fix this I checked "ambush" under spawnflags so that they only get triggered after seeing the player, rather than getting triggered from other enemies attacking the player.
 
+Here is a quick five minute video walkthrough of the first part of my map:
+[![Video][1]][2]
+
+[1]:https://github.com/ethanmogreg/fortressofpain/blob/main/Map/enemiesvideo.png
+
+[2]:https://www.youtube.com/watch?v=i7dseqKI3Ss&feature=youtu.be&ab_channel=Ethanmogreg
 
