@@ -30,5 +30,4 @@ Here is a quick five minute video walkthrough of the first part of my map:
 
 [1]:https://github.com/ethanmogreg/fortressofpain/blob/main/Map/enemiesvideo.png
 
-[2]:https://www.youtube.com/watch?v=i7dseqKI3Ss&feature=youtu.be&ab_channel=Ethanmogreg
-
+[2]:https://www.youtube.com/watch?v=V9zjriAB4Ls&feature=youtu.be&ab_channel=Ethanmogreg
