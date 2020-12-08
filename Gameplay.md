@@ -20,7 +20,7 @@ For whatever reason, this door when opened triggers the secret areas for the pla
 
 I initially placed an enemy on this ramp here, but it got stuck on the ramp and couldn't move at all, so I ended up not having an enemy on the ramp at all. Enemies can walk up the ramp just fine though, but the enemy that starts on it gets stuck. 
 
-!(https://github.com/ethanmogreg/fortressofpain/blob/main/Map/pillars.png)
+![](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/pillars.png)
 Initially all the ogres immediately fell off these pillars. To fix this I just added more room for them to walk on the pillars and I feel it actually looks better that way, and they don't fall off anymore.
 
 The final issue I don't have an image for is enemies being triggered when I didn't want them to. Enemies would already be waiting for the player directly behind a door when they shouldn't be. To fix this I checked "ambush" under spawnflags so that they only get triggered after seeing the player, rather than getting triggered from other enemies attacking the player.
