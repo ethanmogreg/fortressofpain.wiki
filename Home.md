@@ -14,3 +14,5 @@ Welcome to the Fortress of Pain wiki!
 [Topdown and Gameplay Walkthrough](https://github.com/ethanmogreg/fortressofpain/wiki/Topdown-and-Gameplay-Walkthrough)
 
 [Greybox](https://github.com/ethanmogreg/fortressofpain/wiki/greybox)
+
+[Gameplay](https://github.com/ethanmogreg/fortressofpain/wiki/gameplay)
