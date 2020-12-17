@@ -8,6 +8,6 @@ I used way too many torches on my multiplayer map I realize, so I reduced the am
 Here I wanted a bridge that leads to an imposing-looking castle. I know my map is called "Fortress of Pain" but it ended up looking like a castle... I should probably change the name!
 
 # Castle interior
-![](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/Bridge%20of%20Pain.png)
+![](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/Castle_Interior.png)
 
 I used torches as sort of a way to guide the player through the castle, for example you can see torches in the hallways. The interior is mostly lit up with some shadowy corners. The second floor which has enemies on top is made of wood and held up by log pillars. The floor is checkered while the walls are made of stone brick. I wanted the castle to look very old and somewhat worn down, and I feel the textures I chose get that across just fine. 
