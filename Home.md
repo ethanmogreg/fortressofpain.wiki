@@ -16,3 +16,5 @@ Welcome to the Fortress of Pain wiki!
 [Greybox](https://github.com/ethanmogreg/fortressofpain/wiki/greybox)
 
 [Gameplay](https://github.com/ethanmogreg/fortressofpain/wiki/gameplay)
+
+[Lighting and Textures](https://github.com/ethanmogreg/fortressofpain/wiki/Lighting-and-Textures)
