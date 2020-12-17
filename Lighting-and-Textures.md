@@ -10,4 +10,4 @@ Here I wanted a bridge that leads to what I wanted to be an imposing-looking cas
 # Castle interior
 ![](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/Castle_Interior.png)
 
-I used torches as sort of a way to guide the player through the castle, for example you can see torches in the hallways. The interior is mostly lit up with some shadowy corners. The second floor which has enemies on top is made of wood and held up by log pillars. The floor is checkered while the walls are made of stone brick. I wanted the castle to look very old and somewhat worn down, and I feel the textures I chose get that across just fine. 
+I used torches as sort of a way to guide the player through the castle, for example you can see torches in the hallways. The interior is mostly lit up with some shadowy corners. The second floor which has enemies on top is made of wood and held up by log pillars. The floor is checkered while the walls are made of stone brick. I wanted the castle to look very old and worn down, and I feel the textures I chose get that across just fine. 
