@@ -5,7 +5,7 @@ I used way too many torches on my multiplayer map I realize, so I reduced the am
 # Bridge Area Lighting
 ![](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/Bridge%20of%20Pain.png)
 
-Here I wanted a bridge that leads to an imposing-looking castle. I know my map is called "Fortress of Pain" but it ended up looking like a castle... I should probably change the name! Since it's dark (and seemingly night time) I wanted this area to look more dark than the interior, with the most the lighting coming from the torches although the sky adds some as well.
+Here I wanted a bridge that leads to what I wanted to be an imposing-looking castle. I know my map is called "Fortress of Pain" but it ended up looking like a castle... I should probably change the name! Since it's dark (and seemingly night time) I wanted this area to look more dark than the interior, with the most the lighting coming from the torches although the sky adds some as well.
 
 # Castle interior
 ![](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/Castle_Interior.png)
