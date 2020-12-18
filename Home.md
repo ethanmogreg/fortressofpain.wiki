@@ -17,4 +17,6 @@ Welcome to the Fortress of Pain wiki!
 
 [Gameplay](https://github.com/ethanmogreg/fortressofpain/wiki/gameplay)
 
+[Playtesting](https://github.com/ethanmogreg/fortressofpain/wiki/Playtesting)
+
 [Lighting and Textures](https://github.com/ethanmogreg/fortressofpain/wiki/Lighting-and-Textures)
