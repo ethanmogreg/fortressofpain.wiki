@@ -4,4 +4,4 @@ For the first stage of my map, I decided to first add all the floors. I made sur
 
 [1]:https://github.com/ethanmogreg/fortressofpain/blob/main/Map/greybox.png
 
-[2]:https://www.youtube.com/watch?v=i7dseqKI3Ss&feature=youtu.be&ab_channel=Ethanmogreg
+[2]:https://www.youtube.com/watch?v=gSQV6yz6DqM&ab_channel=Ethanmogreg
