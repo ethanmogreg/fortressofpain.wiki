@@ -1,6 +1,6 @@
 It only makes sense that I would playtest my map with players to get feedback and see what could be improved on. 
 
-# Playtest 1 Results
+# Playtest 1 Results - 12/11
 
 ![](https://github.com/ethanmogreg/fortressofpain/blob/main/Map/playtest_1.png)
 
