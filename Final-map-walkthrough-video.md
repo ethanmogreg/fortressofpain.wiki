@@ -3,6 +3,6 @@ It was neat to see my bubble diagrams and graphs turn into an actual playable ma
 # Video walkthrough
 [![Video][1]][2]
 
-[1]:https://github.com/ethanmogreg/fortressofpain/blob/main/Map/greybox.png
+[1]:https://github.com/ethanmogreg/fortressofpain/blob/main/Map/thumbnail.jpg
 
 [2]:https://www.youtube.com/watch?v=gSQV6yz6DqM&ab_channel=Ethanmogreg
